@@ -17,7 +17,15 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-My research follows a **theory-to-practice** paradigm to enhance how foundation models can leverage context **more effectively** *(in-context reasoning)* and **more extensively** *(long-context generalization)*. My principle is to leverage **rigorous mathematical theory to explain empirical intuitions**, **characterize model capabilities**, and **diagnose fundamental bottlenecks** through **controlled experiments**. Building on these findings, I derive **adaptive choices and actionable designs** in **data selection, inference algorithms, and model design** to unlock the full potential of Large Language Models.
+# Research Interests
+
+I use mathematical analysis and controlled experiments to understand how large language models (LLMs) reason in context, including how they correct their own answers and reason step by step. I study three limits of these capabilities and how to address them.
+
+- **Structural limits.** How do rotary position embeddings (RoPE) affect how well LLMs reason over long contexts?
+- **Execution limits.** How can teams of LLM agents schedule parallel work more effectively on research tasks?
+- **Cognitive limits.** How can LLMs use their internal representations to predict their own future states?
+
+I am also interested in post-training LLMs to make sequential decisions with incomplete information. In clinical scenarios, for example, models must decide what information to seek and reason reliably from noisy reports from different people.
 
 You can find my publications on <a href='https://scholar.google.com/citations?hl=en&user=f7KQvukAAAAJ'>Google Scholar <img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>.
 
@@ -107,9 +115,15 @@ Yifei Wang\*, **Yuyang Wu\***, Zeming Wei, Stefanie Jegelka, Yisen Wang
 - *2022.09 - 2026.07*, **Peking University**, B.S. in Computer Science
 
 # 💻 Research Experience
-- *2026.05 - Present*, Research Intern in Prof. Hao Peng's Group, **UIUC**
-  - Studying long-context capabilities through RoPE.
-  - Collaborating with [Yufeng Du](https://openreview.net/profile?id=~Yufeng_Du2) under the supervision of Prof. [Hao Peng](https://haopeng-nlp.github.io).
+- *2026 - Present*, Research Intern at **TUM & MIT**
+  - Studying how LLMs can use their internal beliefs to predict their future states, with Prof. [Stefanie Jegelka](https://people.csail.mit.edu/stefje/).
+
+- *2026 - Present*, Research Intern at GCoM Lab, **Georgia Tech**
+  - Exploring post-training methods to improve parallel reasoning in LLMs, with Prof. [Pan Li](https://sites.google.com/view/panli-purdue).
+
+- *2026.05 - Present*, Research Intern at **UIUC**
+  - Studying the limits of RoPE in long contexts and reinforcement learning for clinical decision-making under the direct supervision of Prof. [Hao Peng](https://haopeng-nlp.github.io).
+  - Collaborating with [Yufeng Du](https://openreview.net/profile?id=~Yufeng_Du2) on RoPE.
 
 - *2025.03 - 2025.06 (ended due to nonacademic circumstances)*, Research Intern at Sky Computing Lab, **UC Berkeley**
   - Studied meta-reasoning capabilities in LLMs.

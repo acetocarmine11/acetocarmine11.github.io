@@ -145,3 +145,8 @@ h1:before, .anchor:before {
     height: $scroll_offset; 
     margin-top: -$scroll_offset;
 }
+
+#research-interests,
+#-research-experience {
+    scroll-margin-top: 3.5rem;
+}
